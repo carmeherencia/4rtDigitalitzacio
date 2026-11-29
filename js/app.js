@@ -860,9 +860,39 @@ document.addEventListener("DOMContentLoaded", () => {
       </a>
     `;
 
-    // 2. Secció de Vídeo Tutorial (Espai reservat o Iframe YouTube)
+    // 2. Secció de Vídeo Tutorial (Espai reservat, Iframe YouTube o llista de vídeos)
     let videoHtml = "";
-    if (practica.videoUrl && practica.videoUrl.trim() !== "") {
+    if (practica.videos && practica.videos.length > 0) {
+      const vidsCards = practica.videos.map((v, i) => {
+        const u = typeof v === "string" ? v : v.url;
+        const ytId = extractYouTubeID(u);
+        if (!ytId) return "";
+        const titolVid = (typeof v === "object" && v.titol) ? v.titol : `Vídeo ${i + 1}`;
+        const descVid = (typeof v === "object" && v.descripcio) ? `<p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.5rem;">${v.descripcio}</p>` : "";
+        return `
+          <div class="video-item-card">
+            <h5 style="margin-bottom:0.35rem; font-size:0.95rem; font-weight:600; color:var(--text-main); display:flex; align-items:center; gap:0.4rem;">
+              <span>📹</span> ${titolVid}
+            </h5>
+            ${descVid}
+            <div class="video-embed-container">
+              <iframe src="https://www.youtube.com/embed/${ytId}" title="${titolVid} - ${practica.titol}" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+            </div>
+          </div>
+        `;
+      }).filter(Boolean).join("");
+
+      if (vidsCards) {
+        videoHtml = `
+          <div class="video-section">
+            <h4 class="section-heading">📹 Vídeos tutorials pas a pas</h4>
+            <div class="videos-multi-grid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem;">
+              ${vidsCards}
+            </div>
+          </div>
+        `;
+      }
+    } else if (practica.videoUrl && practica.videoUrl.trim() !== "") {
       const ytId = extractYouTubeID(practica.videoUrl);
       if (ytId) {
         videoHtml = `
@@ -1557,6 +1587,27 @@ document.addEventListener("DOMContentLoaded", () => {
       appState.subseccioActiva = "practiques";
       appState.practicaActivaId = "photopea_p7";
       appState.faseActivaNum = 1;
+      return;
+    }
+    if (hash === "photopea_p8" || hash === "photopea8" || hash === "p8_photopea") {
+      appState.blocActiuId = "photopea";
+      appState.subseccioActiva = "practiques";
+      appState.practicaActivaId = "photopea_p8";
+      appState.faseActivaNum = 2;
+      return;
+    }
+    if (hash === "photopea_p9" || hash === "photopea9" || hash === "p9_photopea") {
+      appState.blocActiuId = "photopea";
+      appState.subseccioActiva = "practiques";
+      appState.practicaActivaId = "photopea_p9";
+      appState.faseActivaNum = 2;
+      return;
+    }
+    if (hash === "photopea_p10" || hash === "photopea10" || hash === "p10_photopea") {
+      appState.blocActiuId = "photopea";
+      appState.subseccioActiva = "practiques";
+      appState.practicaActivaId = "photopea_p10";
+      appState.faseActivaNum = 2;
       return;
     }
 
