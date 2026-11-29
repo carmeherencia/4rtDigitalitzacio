@@ -1067,14 +1067,14 @@ const CONTINGUTS_CURS = {
       id: "photopea",
       titol: "Imatge amb Photopea",
       icona: "🎨",
-      subtitol: "Edició gràfica avançada per capes, màscares, acoloriment i retoc fotogràfic",
+      subtitol: "Edició gràfica avançada per capes, màscares, retoc fotogràfic, desenfocament de fons, color splash i liquat",
       estat: "actiu",
       color: "#00b894",
-      duradaAproximada: "5 setmanes · 15 hores lectives",
+      duradaAproximada: "6 setmanes · 18 hores lectives",
       einesPrincipals: [
         { nom: "Photopea", url: "https://www.photopea.com/", tipus: "Editor fotogràfic avançat tipus Photoshop al navegador" }
       ],
-      introduccio: "Descobreix el món de l'edició digital i el retoc professional sense instal·lar cap programa. Treballaràs amb capes independents, seleccions, pinzells, acoloriment digital d'il·lustracions mantenint el traç original i eliminació d'imperfeccions o elements no desitjats amb el Tampó de clonar.",
+      introduccio: "Descobreix el món de l'edició digital i el retoc professional sense instal·lar cap programa. Treballaràs amb capes independents, seleccions, pinzells, acoloriment digital d'il·lustracions mantenint el traç original, eliminació d'imperfeccions amb el Tampó de clonar, màscares de capa, desenfocament gaussià de fons, fotografia selectiva en blanc i negre i deformació creativa amb Liquar.",
       
       fases: [
         {
@@ -1084,6 +1084,14 @@ const CONTINGUTS_CURS = {
           einaUrl: "https://www.photopea.com/",
           objectiu: "Dominar el treball no destructiu amb capes, l'aplicació del color digital respectant les línies originals, la neteja d'objectes amb llaç i tampó de clonar, i el retoc facial de retrats amb l'eina pegat i correctors.",
           practiques: ["photopea_p5", "photopea_p6", "photopea_p7"]
+        },
+        {
+          numFase: 2,
+          nom: "Fase 2: Màscares, fotografia selectiva i deformació",
+          eina: "Photopea",
+          einaUrl: "https://www.photopea.com/",
+          objectiu: "Dominar la separació de subjectes amb màscares de capa, el desenfocament de fons tipus càmera reflex (bokeh), la fotografia selectiva en blanc i negre (color splash) i la remodelació de formes amb l'eina Liquar.",
+          practiques: ["photopea_p8", "photopea_p9", "photopea_p10"]
         }
       ],
 
@@ -1106,27 +1114,27 @@ const CONTINGUTS_CURS = {
           recursosMostra: [
             {
               id: "res_pixabay",
-              nom: "Pixabay · Il·lustracions en blanc i negre",
+              nom: "Pixabay · Il·lustracions i dibuixos lliures",
               etiqueta: "Banc d'imatges lliures",
               tipusBadge: "recomanat",
-              url: "https://pixabay.com/illustrations/search/coloring%20page/",
+              url: "https://pixabay.com/",
               descripcio: "Milers de dibuixos de línies netes i zones blanques amb llicència gratuïta per a ús educatiu i comercial."
             },
             {
-              id: "res_openclipart",
-              nom: "Openclipart · Dibuixos de domini públic",
-              etiqueta: "Domini públic (CC0)",
+              id: "res_unsplash",
+              nom: "Unsplash · Recursos visuals lliures",
+              etiqueta: "Llicència lliure",
               tipusBadge: "opcio",
-              url: "https://openclipart.org/",
-              descripcio: "Il·lustracions i cliparts vectorials completament lliures de drets, ideals per descarregar i pintar directament."
+              url: "https://unsplash.com/",
+              descripcio: "Gran col·lecció d'imatges i fotografies d'alta qualitat per descarregar i treballar directament."
             },
             {
-              id: "res_rawpixel",
-              nom: "Rawpixel · Dissenys i línies d'alta qualitat",
-              etiqueta: "Llicència oberta",
+              id: "res_pexels",
+              nom: "Pexels · Imatges i dissenys gratuïts",
+              etiqueta: "Domini gratuït",
               tipusBadge: "opcio",
-              url: "https://www.rawpixel.com/",
-              descripcio: "Imatges i dibuixos artístics vintage i contemporanis amb excel·lent definició de contorns per acolorir."
+              url: "https://www.pexels.com/",
+              descripcio: "Imatges i recursos visuals d'alta qualitat completament lliures de drets per a projectes digitals."
             }
           ],
 
@@ -1161,7 +1169,7 @@ const CONTINGUTS_CURS = {
           ],
 
           pasos: [
-            "Cerca i descarrega una il·lustració en blanc i negre que tingui contorns negres clars i zones interiors blanques a Pixabay, Openclipart o Rawpixel. Desa-la al teu dispositiu dins de la carpeta '05_Ilustracion'. Comprova que la llicència en permeti la modificació.",
+            "Cerca i descarrega una il·lustració en blanc i negre que tingui contorns negres clars i zones interiors blanques a Pixabay, Unsplash o Pexels. Desa-la al teu dispositiu dins de la carpeta '05_Ilustracion'. Comprova que la llicència en permeti la modificació.",
             "Accedeix a Photopea des del teu navegador fent clic al botó superior 'Obrir Photopea'.",
             "Obre la imatge anant al menú superior: 'Fitxer' ➔ 'Obre' (o arrossega directament el dibuix a la finestra de Photopea). Comprova que es visualitza correctament.",
             "Obre el panell Capes situat a la part lateral dreta. Selecciona la capa del dibuix i fes-ne una còpia duplicada prement la drecera Ctrl + J.",
@@ -1456,7 +1464,7 @@ const CONTINGUTS_CURS = {
               nom: "Pixabay · Retrats en primer pla lliures",
               etiqueta: "Banc de retrats gratuïts",
               tipusBadge: "recomanat",
-              url: "https://pixabay.com/photos/search/portrait%20face/",
+              url: "https://pixabay.com/",
               descripcio: "Fotografies de persones en alta resolució, ideals per practicar el retoc facial no destructiu."
             },
             {
@@ -1464,7 +1472,7 @@ const CONTINGUTS_CURS = {
               nom: "Unsplash · Retrats fotogràfics d'estudi",
               etiqueta: "Llicència lliure",
               tipusBadge: "opcio",
-              url: "https://unsplash.com/s/photos/portrait",
+              url: "https://unsplash.com/",
               descripcio: "Retrats amb il·luminació natural o d'estudi per treballar la correcció d'ulleres i textures de pell."
             },
             {
@@ -1472,7 +1480,7 @@ const CONTINGUTS_CURS = {
               nom: "Pexels · Primers plans facials",
               etiqueta: "Domini gratuït",
               tipusBadge: "opcio",
-              url: "https://www.pexels.com/search/portrait/",
+              url: "https://www.pexels.com/",
               descripcio: "Plans detallats de rostres amb varietat de tons de pell per posar a prova l'eina pegat i correctors."
             }
           ],
@@ -1569,6 +1577,333 @@ const CONTINGUTS_CURS = {
                 { nom: "En procés", punts: 1.5, detall: "Lliura el JPG final però oblida el fitxer editable PSD amb capes o no redacta la reflexió ètica." },
                 { nom: "Assolit", punts: 2.0, detall: "Lliura correctament els 4 arxius demanats amb la nomenclatura indicada i cita la font de la foto." },
                 { nom: "Excel·lent", punts: 2.5, detall: "Lliurament complet i impecable dels 4 fitxers, acompanyat d'una reflexió crítica i madura sobre el retoc a les xarxes." }
+              ]
+            }
+          ]
+        },
+
+        // ====================================================================
+        // PRÀCTICA 8 - PHOTOPEA: DESENFOCAMENT DE FONS (EFECTE BOKEH)
+        // ====================================================================
+        {
+          id: "photopea_p8",
+          fase: "Fase 2: Màscares, fotografia selectiva i deformació",
+          numFase: 2,
+          faseNomCurt: "Fase 2",
+          titol: "Pràctica 8: Desenfocament de fons (Efecte Bokeh i profunditat de camp)",
+          subtitol: "Separar una persona o un objecte del fons mitjançant selecció ràpida i màscara de capa per aconseguir un fons desenfocat com el de les càmeres reflex professionals.",
+          herramienta: "Photopea",
+          herramientaUrl: "https://www.photopea.com/",
+          videoUrl: "https://youtu.be/nQgPvTKgDpU?si=7Yjp4LACa0zTyCCZ",
+          queAprendremos: "En aquesta pràctica aprendràs a separar una persona o un objecte del fons d'una fotografia per aconseguir un efecte semblant al de les càmeres fotogràfiques professionals: el subjecte principal queda completament nítid i enfocat, mentre que el fons apareix suaument desenfocat (profunditat de camp reduïda o efecte bokeh). Aquesta tècnica s'utilitza àmpliament en fotografia de retrat, publicitat i catàlegs de producte. Treballaràs de forma no destructiva amb l'eina de selecció ràpida (Quick Selection Tool) o Magic Cut, màscares de capa i el filtre Desenfocament gaussià (Gaussian Blur).",
+          
+          recursosMostra: [
+            {
+              id: "res_pexels_p8",
+              nom: "Pexels · Retrats i persones a l'aire lliure",
+              etiqueta: "Banc de fotos lliures",
+              tipusBadge: "recomanat",
+              url: "https://www.pexels.com/",
+              descripcio: "Ideal per trobar fotos amb persones o objectes en primer pla i fons detallats ('person in a park', 'portrait in the street')."
+            },
+            {
+              id: "res_unsplash_p8",
+              nom: "Unsplash · Fotografia urbana i de natura",
+              etiqueta: "Llicència lliure",
+              tipusBadge: "opcio",
+              url: "https://unsplash.com/",
+              descripcio: "Gran resolució i contrast nítid entre el subjecte i l'entorn ('person in nature', 'product photography')."
+            },
+            {
+              id: "res_pixabay_p8",
+              nom: "Pixabay · Fotografia de producte i primers plans",
+              etiqueta: "Banc gratuït",
+              tipusBadge: "opcio",
+              url: "https://pixabay.com/",
+              descripcio: "Milers de fotografies gratuïtes d'objectes i models amb llicència lliure per a ús educatiu i comercial."
+            }
+          ],
+
+          pasos: [
+            "Busca a Pexels, Unsplash o Pixabay una fotografia que compleixi tres condicions: una persona o un objecte en primer pla, un fons amb força elements o detalls i un subjecte ben diferenciat del fons. Pots utilitzar termes com 'person in a park', 'portrait in the street', 'person in nature' o 'product photography'. Desa-la i copia l'enllaç de la fotografia comprovant-ne les condicions d'ús.",
+            "Entra a Photopea fent clic al botó superior 'Obrir Photopea' i obre la fotografia des de 'Fitxer' (File) ➔ 'Obre' (Open).",
+            "Al panell de capes de la dreta, duplica la capa de la fotografia prement Ctrl + J. Canvia el nom de la capa duplicada a 'FOTOGRAFIA ORIGINAL'.",
+            "Selecciona l'eina Quick Selection Tool (selecció ràpida a la barra d'eines lateral) o prova el menú superior 'Selecciona' ➔ 'Magic Cut' si et resulta més fàcil.",
+            "Selecciona la persona o l'objecte que vols mantenir enfocat. Revisa que la selecció inclogui tota la figura.",
+            "Si has seleccionat massa zona per error, mantén premuda la tecla Alt mentre passes el pinzell per restar àrees de la selecció.",
+            "Quan la selecció estigui correctament ajustada, fes clic al botó 'Afegeix màscara de capa' (Add Raster Mask) a la barra inferior del panell de capes per separar el subjecte del fons.",
+            "Duplica la fotografia original una altra vegada amb Ctrl + J i col·loca aquesta còpia just a sota de la capa del subjecte. Anomena-la 'FONS DESENFOCAT'.",
+            "Selecciona la capa 'FONS DESENFOCAT' i ves al menú 'Filtre' (Filter) ➔ 'Desenfocament' (Blur) ➔ 'Desenfocament gaussià' (Gaussian Blur).",
+            "Augmenta el valor del radi fins que el fons quedi desenfocat, però sense perdre completament els colors ni les formes. Confirma l'efecte prement 'D'acord' (OK). Consell: no exageris el desenfocament; el resultat ha de semblar una fotografia real.",
+            "Revisa el resultat final: el subjecte ha de quedar ben enfocat, el fons ha d'estar desenfocat i les vores de la persona o de l'objecte no han de tenir halos estranys. Compara la imatge original amb la modificada commutant la visibilitat de les capes.",
+            "Desa el projecte editable a 'Fitxer' ➔ 'Desa com a PSD' amb el nom '08_projecte_photopea.psd', i exporta la imatge acabada a 'Fitxer' ➔ 'Exporta com a' ➔ 'JPG' amb el nom '08_foto_final.jpg'."
+          ],
+
+          reto: "Repeteix l'activitat amb una segona fotografia, però aquesta vegada destaca un objecte (com ara una ampolla, un vehicle o unes sabatilles) en lloc d'una persona, o experimenta aplicant un degradat suau a la màscara perquè el desenfocament augmenti progressivament cap a l'horitzó.",
+
+          entrega: "Lliura a la tasca corresponent de Google Classroom els 4 fitxers següents:<br>• <strong>08_foto_original.jpg</strong> (Fotografia original sense modificar)<br>• <strong>08_foto_final.jpg</strong> (Fotografia modificada amb el subjecte enfocat i el fons desenfocat)<br>• <strong>08_projecte_photopea.psd</strong> (Arxiu PSD editable amb les capes independents i la màscara)<br>• <strong>08_enllac_font.txt</strong> (Document breu amb l'enllaç a la fotografia original utilitzada i la seva llicència).",
+
+          rubrica: [
+            {
+              criteri: "Precisió en la selecció del subjecte i màscara de capa",
+              descripcio: "Aïlla completament la persona o objecte respectant contorns i detalls sense retallar parts essencials.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "Selecció molt deficient amb talls irregulars o pèrdua de parts importants del subjecte." },
+                { nom: "En procés", punts: 1.5, detall: "Selecció acceptable però amb vores aspres o restes evidents del fons al voltant de la figura." },
+                { nom: "Assolit", punts: 2.0, detall: "Bona selecció amb Quick Selection o Magic Cut i aplicació correcta de la màscara de capa." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Selecció mil·limètrica exemplar, perfilant cabells o contorns complexos de forma totalment neta." }
+              ]
+            },
+            {
+              criteri: "Aplicació i naturalitat del desenfocament gaussià (Efecte Bokeh)",
+              descripcio: "Gradua el radi del filtre per aconseguir un desenfocament fotogràfic realista d'obertura professional.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "No aplica el desenfocament o ho fa directament sobre el subjecte en lloc del fons." },
+                { nom: "En procés", punts: 1.5, detall: "Desenfocament excessiu que destrueix totalment l'escena o insuficient per notar la profunditat." },
+                { nom: "Assolit", punts: 2.0, detall: "Aplica el filtre gaussià a la capa de fons amb un radi equilibrat que simula una lent lluminosa." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Efecte bokeh perfectament calibrat: fons suau, preservació de la paleta de color i profunditat òptica professional." }
+              ]
+            },
+            {
+              criteri: "Estructura de capes no destructiva i neteja d'halos",
+              descripcio: "Separa el subjecte i el fons en capes independents i verifica que no es produeixin halos falsos a les vores.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "Modifica la imatge sobre una única capa sense possibilitat d'edició posterior." },
+                { nom: "En procés", punts: 1.5, detall: "Duplica capes però apareixen halos borrosos o colors estranys a les vores del subjecte." },
+                { nom: "Assolit", punts: 2.0, detall: "Estructura correcta de capes (subjecte nítid a dalt, fons desenfocat a sota) sense interferències visuals." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Integració òptica perfecta: vores fusionades de manera invisible sense cap halo o vora duplicada." }
+              ]
+            },
+            {
+              criteri: "Gestió d'arxius (JPG + PSD), lliurament i citació de fonts",
+              descripcio: "Desa els arxius amb la nomenclatura requerida i adjunta l'enllaç original de descàrrega.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "Lliurament incomplet o formats incorrectes sense el fitxer mestre PSD." },
+                { nom: "En procés", punts: 1.5, detall: "Lliura els arxius però no respecta la nomenclatura o oblida l'enllaç de la font." },
+                { nom: "Assolit", punts: 2.0, detall: "Lliura els 4 arxius demanats (original, final, PSD i enllaç) complint els requisits." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Lliurament impecable amb organització modèlica de capes al PSD i documentació completa de la font." }
+              ]
+            }
+          ]
+        },
+
+        // ====================================================================
+        // PRÀCTICA 9 - PHOTOPEA: NOMÉS UN COLOR! FOTOGRAFIA SELECTIVA (COLOR SPLASH)
+        // ====================================================================
+        {
+          id: "photopea_p9",
+          fase: "Fase 2: Màscares, fotografia selectiva i deformació",
+          numFase: 2,
+          faseNomCurt: "Fase 2",
+          titol: "Pràctica 9: Només un color! Fotografia selectiva (Color Splash)",
+          subtitol: "Convertir una fotografia a blanc i negre i recuperar el color original d'un únic element amb màscares de capa i pinzell per crear impacte visual publicitari.",
+          herramienta: "Photopea",
+          herramientaUrl: "https://www.photopea.com/",
+          videoUrl: "https://youtu.be/nNHYi_sg08Q?si=vbyKzM2xi9gGCkPK",
+          queAprendremos: "En aquesta pràctica aprendràs a dominar la tècnica de la fotografia selectiva o 'Color Splash': convertir una fotografia sencera a blanc i negre i mantenir únicament un element clau amb el seu color original intens. Aquesta tècnica s'utilitza contínuament en publicitat i disseny gràfic per dirigir immediatament l'atenció de l'espectador cap a un element concret (com ara un paraigua vermell sota la pluja, un taxi groc a Nova York, una rosa vermella o unes sabates intenses). Utilitzaràs la desaturació mitjançant To/Saturació (Hue/Saturation), màscares de capa i l'eina Pinzell alternant entre color negre (per revelar el color) i blanc (per corregir errors).",
+          
+          recursosMostra: [
+            {
+              id: "res_pexels_p9",
+              nom: "Pexels · Imatges amb elements de color viu",
+              etiqueta: "Banc de fotos lliures",
+              tipusBadge: "recomanat",
+              url: "https://www.pexels.com/",
+              descripcio: "Cerca fotos amb elements vius: 'red umbrella in rain', 'yellow cab new york', 'red rose', 'red shoes'."
+            },
+            {
+              id: "res_unsplash_p9",
+              nom: "Unsplash · Contrastos visuals i objectes urbans",
+              etiqueta: "Llicència lliure",
+              tipusBadge: "opcio",
+              url: "https://unsplash.com/",
+              descripcio: "Gran varietat d'imatges d'alta qualitat amb objectes de colors saturats ideals per destacar en blanc i negre."
+            },
+            {
+              id: "res_pixabay_p9",
+              nom: "Pixabay · Flors, roba i vehicles destacats",
+              etiqueta: "Banc gratuït",
+              tipusBadge: "opcio",
+              url: "https://pixabay.com/",
+              descripcio: "Milers de fotografies de cotxes, flors i accessoris amb llicència gratuïta per treballar a classe."
+            }
+          ],
+
+          pasos: [
+            "Busca i descarrega a Pexels, Unsplash o Pixabay una fotografia que contingui un element de color molt destacat (per exemple: una persona amb un paraigua vermell, una flor de color viu, un cotxe groc o vermell, unes sabates intenses o un globus). Desa-la com a '09_foto_original.jpg' i guarda l'enllaç.",
+            "Obre Photopea i carrega la fotografia anant a 'Fitxer' (File) ➔ 'Obre' (Open).",
+            "Al panell de capes, fes doble clic sobre la capa inferior i anomena-la 'ORIGINAL'.",
+            "Duplica la capa prement Ctrl + J. Canvia el nom de la capa superior duplicada a 'BLANC I NEGRE'.",
+            "Selecciona la capa superior 'BLANC I NEGRE' i ves al menú 'Imatge' (Image) ➔ 'Ajustaments' (Adjustments) ➔ 'To/Saturació' (Hue/Saturation).",
+            "Redueix la barra de 'Saturació' (Saturation) fins a -100 i confirma amb 'D'acord' (OK). Ara tota la imatge superior ha de quedar completament en blanc i negre.",
+            "Amb la capa 'BLANC I NEGRE' seleccionada, afegeix una màscara de capa fent clic a la icona 'Afegeix màscara de capa' (Add Raster Mask) a la barra inferior del panell de capes.",
+            "Selecciona l'eina Pinzell (Brush Tool - drecera tecla B) i tria el color NEGRE com a color frontal a la paleta d'eines (prem la lletra D per restablir colors blanc/negre, i la lletra X per intercanviar-los).",
+            "Ajusta la mida del pinzell perquè s'adapti a l'element i pinta directament sobre la màscara, damunt de l'objecte que vols deixar en color. Veuràs com el color original reapareix a l'instant!",
+            "Recorda el principi fonamental de la màscara: el color NEGRE amaga la capa en blanc i negre deixant veure el color original de sota; el BLANC torna a tapar i restaura el blanc i negre.",
+            "Perfecciona el resultat: augmenta el zoom (tecla Z), redueix la mida del pinzell per perfilar les vores amb precisió i, si et passes pintant de més, canvia el pinzell a color BLANC per corregir-ho.",
+            "Desa el treball editable a 'Fitxer' ➔ 'Desa com a PSD' amb el nom '09_projecte_photopea.psd', i exporta la imatge final a 'Fitxer' ➔ 'Exporta com a' ➔ 'JPG' amb el nom '09_foto_final.jpg'."
+          ],
+
+          reto: "Fes una segona versió de la fotografia deixant dos elements de color en comptes d'un, o utilitza una opacitat del pinzell al 50% en certes àrees secundàries per aconseguir tons pastel semi-desaturats.",
+
+          entrega: "Lliura a la tasca corresponent de Google Classroom els 4 arxius següents:<br>• <strong>09_foto_original.jpg</strong> (Fotografia original a tot color)<br>• <strong>09_foto_final.jpg</strong> (Fotografia monocromàtica amb l'únic element destacat en color original)<br>• <strong>09_projecte_photopea.psd</strong> (Arxiu PSD editable amb la capa monocroma i la màscara de capa intacta)<br>• <strong>09_enllac_font.txt</strong> (Document breu amb l'enllaç original de la imatge i les condicions d'ús).",
+
+          rubrica: [
+            {
+              criteri: "Conversió precisa a blanc i negre (Hue/Saturation)",
+              descripcio: "Desatura completament la capa superior preservant la lluminositat i el contrast dels grisos.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "No sap desaturar la imatge o aplica ajustos incorrectes que cremen o enfosqueixen l'escena." },
+                { nom: "En procés", punts: 1.5, detall: "Aplica desaturació parcial quedant restes de color no desitjades a la capa de fons." },
+                { nom: "Assolit", punts: 2.0, detall: "Desaturació correcta al -100% amb balanç tonal net en blanc i negre a la capa superior." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Blanc i negre fotogràfic impecable amb contrast equilibrat i separació cromàtica impecable." }
+              ]
+            },
+            {
+              criteri: "Ús de màscara de capa i pinzell negre/blanc",
+              descripcio: "Aplica la màscara de capa no destructiva pintant amb negre per revelar i blanc per rectificar.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "Esborra amb la goma d'esborrar convencional destruint els píxels de la fotografia." },
+                { nom: "En procés", punts: 1.5, detall: "Crea la màscara però es confon amb els colors blanc/negre generant taques o confusió." },
+                { nom: "Assolit", punts: 2.0, detall: "Comprèn i aplica correctament la màscara de capa revelant el color només a l'element indicat." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Domini absolut del flux no destructiu de màscares, commutant amb agilitat (tecla X) entre blanc i negre." }
+              ]
+            },
+            {
+              criteri: "Precisió en els contorns i acabat de l'element destacat",
+              descripcio: "Perfila els límits de l'objecte sense sortir dels contorns ni deixar zones desaturades a l'interior.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "Pinta amb un pinzell massa gros deixant halos de color al voltant de l'objecte." },
+                { nom: "En procés", punts: 1.5, detall: "La vora és irregular i s'observen petites zones de color filtrades al fons o parts grises a l'objecte." },
+                { nom: "Assolit", punts: 2.0, detall: "Bona neteja de contorns treballant amb zoom i mida de pinzell ajustada a les vores." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Acabat professional publicitari d'impacte: contorns mil·limètrics sense cap fuita cromàtica." }
+              ]
+            },
+            {
+              criteri: "Gestió d'arxius (JPG + PSD) i lliurament a Classroom",
+              descripcio: "Exporta els dos formats amb la nomenclatura demanada i cita la font de descàrrega.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "Lliura només el JPG o arxius danyats sense el PSD de capes." },
+                { nom: "En procés", punts: 1.5, detall: "Lliura els arxius però amb noms erronis o sense indicar la font d'origen." },
+                { nom: "Assolit", punts: 2.0, detall: "Lliura correctament els 4 arxius (original, final, PSD amb màscara i enllaç de la foto)." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Lliurament complet exemplar amb nomenclatura correcta i màscara de capa totalment editable." }
+              ]
+            }
+          ]
+        },
+
+        // ====================================================================
+        // PRÀCTICA 10 - PHOTOPEA: REMODELEM UNA IMATGE AMB L'EINA LIQUAR (LIQUIFY)
+        // ====================================================================
+        {
+          id: "photopea_p10",
+          fase: "Fase 2: Màscares, fotografia selectiva i deformació",
+          numFase: 2,
+          faseNomCurt: "Fase 2",
+          titol: "Pràctica 10: Remodelem una imatge amb l'eina Liquar (Liquify)",
+          subtitol: "Modificar formes, volums i siluetes mitjançant deformació digital no destructiva i reflexionar críticament sobre l'impacte del retoc en la percepció de la realitat.",
+          herramienta: "Photopea",
+          herramientaUrl: "https://www.photopea.com/",
+          videoUrl: "https://youtu.be/V5PEKDXTsoI?si=EgYWtp5AbcNkS6N6",
+          videos: [
+            {
+              titol: "Tutorial 1: Funcionament bàsic del Filtre Liquar",
+              url: "https://youtu.be/V5PEKDXTsoI?si=EgYWtp5AbcNkS6N6",
+              descripcio: "Explicació pas a pas de les eines de deformar, inflar, encongir i reconstruir."
+            },
+            {
+              titol: "Tutorial 2: Guia de deformació i retoc facial",
+              url: "https://youtu.be/klgR5hgQCl8?si=PZ7o_xQOV5g6sSVO",
+              descripcio: "Com controlar el pinzell de deformació per aconseguir retocs nets i proporcionats."
+            }
+          ],
+          queAprendremos: "En aquesta pràctica aprendràs a utilitzar l'eina Liquar (Liquify) de Photopea per transformar i remodelar les formes d'una fotografia. Descobriràs com una eina de retoc pot alterar l'aparença d'una persona, un animal, un objecte o una cara. Experimentaràs amb les subeines clau: Deformar (Forward Warp), Inflar (Bloat), Encongir (Pucker) i Reconstruir (Reconstruct). Aprendràs a treballar en una capa duplicada per no alterar la foto original, compararàs l'abans i el després i reflexionaràs sobre com aquestes modificacions digitals poden influir en la nostra percepció de la realitat i els cànons estètics a les xarxes socials.",
+          
+          recursosMostra: [
+            {
+              id: "res_pexels_p10",
+              nom: "Pexels · Retrats, persones i objectes",
+              etiqueta: "Banc de fotos lliures",
+              tipusBadge: "recomanat",
+              url: "https://www.pexels.com/",
+              descripcio: "Fotografies de persones de cos sencer, retrats facials, animals o objectes com ampolles, cotxes o fruites."
+            },
+            {
+              id: "res_unsplash_p10",
+              nom: "Unsplash · Siluetes i fotografia d'estudi",
+              etiqueta: "Llicència lliure",
+              tipusBadge: "opcio",
+              url: "https://unsplash.com/",
+              descripcio: "Imatges nítides de bona definició per posar a prova la deformació elàstica i el control de píxels."
+            },
+            {
+              id: "res_pixabay_p10",
+              nom: "Pixabay · Cares, fauna i dissenys",
+              etiqueta: "Banc gratuït",
+              tipusBadge: "opcio",
+              url: "https://pixabay.com/",
+              descripcio: "Milers d'imatges lliures de drets per experimentar amb transformacions subtils o caricatures divertides."
+            }
+          ],
+
+          pasos: [
+            "Tria i descarrega a Pexels, Unsplash o Pixabay una fotografia que contingui una figura o objecte que es pugui deformar (una persona de cos sencer, un retrat d'una cara, un animal o un objecte com una ampolla, un cotxe o una fruita). Desa-la a l'ordinador com a 'Practica10_Original.jpg' i copia'n l'enllaç.",
+            "Entra a Photopea i obre la fotografia des de 'Fitxer' (File) ➔ 'Obre' (Open).",
+            "Al panell de capes, selecciona la capa de la fotografia i duplica-la prement Ctrl + J.",
+            "Canvia el nom de les capes fent doble clic sobre cadascuna: anomena la capa inferior 'Original' i la superior 'Retoc'. Treballarem sempre sobre la còpia per conservar la fotografia original intacta.",
+            "Amb la capa 'Retoc' seleccionada, ves al menú superior: 'Filtre' (Filter) ➔ 'Liquar' (Liquify). S'obrirà una finestra nova a pantalla completa amb la imatge i les eines de deformació.",
+            "Experimenta amb les eines de la barra esquerra: Forward Warp (deformar i desplaçar parts), Bloat (inflar i eixamplar la zona clicada), Pucker (encongir i reduir volums) i Reconstruct (reconstruir i recuperar progressivament la forma original si t'has passat).",
+            "Consell d'ús: Comença amb un pinzell de mida mitjana i fes moviments suaus. Si deformes massa una zona, utilitza Reconstruct per recuperar-ne la forma.",
+            "Crea la teva transformació escollint una d'aquestes opcions: modificar subtilment la silueta d'una persona, crear una caricatura exagerant algunes formes d'una cara, deformar un animal o transformar un objecte fins a aconseguir un resultat sorprenent.",
+            "Quan estiguis satisfet amb el resultat a la finestra de Liquar, prem el botó 'D'acord' (OK) per aplicar els canvis a la capa.",
+            "Compara el resultat amb l'original: ves al panell de capes i fes clic a la icona de l'ull de la capa 'Retoc' per amagar-la i veure l'original. Torna a activar l'ull per observar com ha canviat l'aparença.",
+            "Reflexiona i respon en un document de text breu:<br>1. Quines parts de la fotografia has modificat?<br>2. Quina eina de Liquar has utilitzat més?<br>3. La imatge retocada sembla realista o molt manipulada?<br>4. Creus que una fotografia retocada pot transmetre una idea falsa de la realitat?<br>5. Per què és important saber que moltes imatges que veiem a les xarxes socials poden estar modificades?",
+            "Desa el treball editable a 'Fitxer' ➔ 'Desa com a PSD' amb el nom 'Practica10_NomCognom.psd', i exporta la imatge retocada a 'Fitxer' ➔ 'Exporta com a' ➔ 'JPG' amb el nom 'Practica10_Retocada.jpg'."
+          ],
+
+          reto: "Fes dues versions diferents de la mateixa fotografia: una transformació subtil que sembli completament realista, i una transformació exagerada com si fos una caricatura. Compara-les i observa fins a quin punt es pot canviar la realitat amb una sola eina.",
+
+          entrega: "Lliura a la tasca corresponent de Google Classroom els 4 elements següents:<br>• <strong>Practica10_Original.jpg</strong> (Fotografia original sense deformar)<br>• <strong>Practica10_Retocada.jpg</strong> (Fotografia transformada amb l'eina Liquar)<br>• <strong>Practica10_NomCognom.psd</strong> (Projecte editable amb les dues capes: 'Original' i 'Retoc')<br>• <strong>Practica10_Reflexio.txt</strong> (Document amb les respostes a les 5 preguntes sobre la influència del retoc digital a les xarxes).",
+
+          rubrica: [
+            {
+              criteri: "Domini tècnic de l'eina Liquar i les seves subeines",
+              descripcio: "Utilitza amb control Deformar (Forward Warp), Inflar (Bloat), Encongir (Pucker) i Reconstruir (Reconstruct).",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "No troba el filtre Liquar o no sap aplicar cap de les eines de deformació." },
+                { nom: "En procés", punts: 1.5, detall: "Aplica deformacions massa brusques amb talls i distorsions pixelades sense utilitzar el pinzell adequat." },
+                { nom: "Assolit", punts: 2.0, detall: "Controla la mida del pinzell i aplica amb coherència les eines de deformació i reconstrucció." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Domini mil·limètric de les eines de liquat, aconseguint deformacions fluides i transicions anatòmiques netes." }
+              ]
+            },
+            {
+              criteri: "Flux de treball no destructiu amb capes duplicades",
+              descripcio: "Conserva intacta la capa original i realitza la transformació exclusivament a la capa duplicada 'Retoc'.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "Aplica el filtre Liquar directament sobre la capa de fons sense crear còpia de seguretat." },
+                { nom: "En procés", punts: 1.5, detall: "Duplica la capa però s'equivoca d'ordre o no anomena correctament les capes." },
+                { nom: "Assolit", punts: 2.0, detall: "Treballa correctament sobre la capa 'Retoc' mantenint la capa 'Original' intacta a sota." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Organització de capes exemplar que permet comparar de manera immediata l'abans i el després." }
+              ]
+            },
+            {
+              criteri: "Creativitat i coherència visual del resultat",
+              descripcio: "Aconsegueix la transformació escollida (subtil, caricatura o deformació d'objecte) amb cura estètica.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "Resultat descuidat amb artefactes gràfics greus o sense transformació apreciable." },
+                { nom: "En procés", punts: 1.5, detall: "Transformació parcial amb defectes evidents o pèrdua de proporció no justificada." },
+                { nom: "Assolit", punts: 2.0, detall: "Transformació ben definida que assoleix l'objectiu marcat (subtil o creatiu)." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Resultat visual extraordinari amb gran sentit estètic o expressiu i acabat de gran qualitat." }
+              ]
+            },
+            {
+              criteri: "Reflexió ètica crítica i gestió d'arxius (PSD + JPG)",
+              descripcio: "Respon amb maduresa a les preguntes de reflexió sobre el retoc a les xarxes i lliura tots els fitxers requerits.",
+              nivells: [
+                { nom: "No assolit", punts: 1.0, detall: "No respon a les preguntes de reflexió o el lliurament dels arxius està incomplet." },
+                { nom: "En procés", punts: 1.5, detall: "Respostes telegràfiques o superficials sense anàlisi crítica sobre la manipulació digital." },
+                { nom: "Assolit", punts: 2.0, detall: "Respon adequadament a les 5 preguntes i lliura els 4 arxius demanats amb noms correctes." },
+                { nom: "Excel·lent", punts: 2.5, detall: "Reflexió crítica profunda sobre l'impacte dels cànons digitals i les xarxes, amb lliurament impecable." }
               ]
             }
           ]
