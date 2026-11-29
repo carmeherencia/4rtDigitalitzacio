@@ -831,7 +831,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Selector de pastilles de pràctiques de la fase o bloc
     let pillsHtml = "";
-    const listPractiques = faseObj ? faseObj.practiques : bloc.practiques.map(p => p.id);
+    // Per al bloc de Photopea mostrem SEMPRE TOTES les pràctiques (P5 a P10) perquè siguin visibles a l'instant
+    const listPractiques = (bloc.id === "photopea" && bloc.practiques)
+      ? bloc.practiques.map(p => p.id)
+      : (faseObj ? faseObj.practiques : (bloc.practiques ? bloc.practiques.map(p => p.id) : []));
     if (listPractiques && listPractiques.length > 1) {
       pillsHtml = `<div class="practices-selector-bar"><div class="practices-pills">`;
       listPractiques.forEach(pId => {
@@ -1351,8 +1354,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const pillBtns = mainWorkspace.querySelectorAll(".practice-pill-btn");
     pillBtns.forEach(btn => {
       btn.addEventListener("click", () => {
-        appState.practicaActivaId = btn.dataset.practicaId;
-        window.location.hash = `#${btn.dataset.practicaId}`;
+        const pId = btn.dataset.practicaId;
+        appState.practicaActivaId = pId;
+        const pObj = bloc.practiques ? bloc.practiques.find(p => p.id === pId) : null;
+        if (pObj && pObj.numFase) {
+          appState.faseActivaNum = pObj.numFase;
+        }
+        window.location.hash = `#${pId}`;
         renderApp();
       });
     });
